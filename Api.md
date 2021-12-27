@@ -1,4 +1,3 @@
-# API #
 All the documentation of the API
 
 Check the parameters [here](#parameters).
