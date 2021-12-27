@@ -1,4 +1,3 @@
-# Screenshot #
 A project with the idea to provide a basic API for screenshotting pages dinamically.
 
 ## Description
