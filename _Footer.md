@@ -1,0 +1,1 @@
+Take screenshots with a simple API
