@@ -15,10 +15,18 @@ So by building my own system, I bring new errors and risky choices, but at least
 ## Production
 The production enviroment is currently hosted at [screenshot.jofaval.com](https://screenshot.jofaval.com).
 
+### Pre-Requirements
+- Download de [Chromium](https://chromedriver.chromium.org/downloads) and [Firefox](https://github.com/mozilla/geckodriver/releases) drivers. Avilable for free at the given links.
+- PHP 7.x.x
+- Python >= 3.4.0
+- Implementing a deployment system, seriously.
+
 ### Deploy
 There's a `ci` folder in case you want to implement your own solution (my case).
 
 If you have the means to actually implement a proper ci solution or use an existent one, you can ignore or use this folder at will. As it won't hold any logic.
+
+For a complete visualization of the folder structure, [click here](./docs/en/Structure.md).
 
 ## API
 There's only one endpoint, at the start of the project
@@ -26,7 +34,7 @@ There's only one endpoint, at the start of the project
 The root of the page: `/`, it may work without the separator, but it's a good practice to leave it untouched.
 
 ### The advanced documentaiton
-All the details in a better manner are explain on the [API documentation](./Api)
+All the details in a better manner are explain on the [API documentation](./docs/en/Api.md)
 
 ### Some examples
 
@@ -40,7 +48,7 @@ Instead of specifying an array of possible devices, regsitering them, choose you
 
 Specified in `px`, maybe in a future implementation it can have a units system.
 
-`{API_BASE_URL}/?url={$site}&width={$width}=height{$height}`
+`{API_BASE_URL}/?url={$site}&width={$width}&height={$height}`
 
 #### Get a screenshot on a browser
 Different browsers bring different results. So at least for now it may just work with Chromium and/or Firefox.
